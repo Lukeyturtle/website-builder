@@ -6,7 +6,7 @@ export default function MarketingPage() {
     <main className="mx-auto flex min-h-screen max-w-5xl flex-col px-6">
       <header className="flex items-center justify-between py-6">
         <Link href="/" className="text-base font-semibold tracking-tight">
-          websitebuilder
+          websiter
         </Link>
         <nav className="flex items-center gap-2">
           <Button asChild variant="ghost">

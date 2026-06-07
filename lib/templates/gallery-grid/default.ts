@@ -14,6 +14,6 @@ export const galleryGridDefault: GalleryGridContent = {
     ],
   },
   footer: {
-    text: "© Your Name. Built with websitebuilder.",
+    text: "© Your Name. Built with Websiter.",
   },
 };

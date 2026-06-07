@@ -1,4 +1,4 @@
--- websitebuilder schema
+-- websiter schema
 -- Run this in the Supabase SQL editor (or via the Supabase CLI) for a fresh project.
 
 create extension if not exists "uuid-ossp";

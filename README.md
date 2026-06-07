@@ -1,4 +1,4 @@
-# websitebuilder
+# Websiter
 
 A multi-tenant, no-code portfolio site builder. Pick a template, edit text and images via forms,
 publish to a free subdomain, and optionally attach a custom domain.
@@ -14,9 +14,9 @@ publish to a free subdomain, and optionally attach a custom domain.
 
 One Next.js app serves two surfaces, distinguished by host in `middleware.ts`:
 
-1. The **editor app** on the apex (`websitebuilder.app` / `localhost:3000`) — marketing, auth,
+1. The **editor app** on the apex (`websiter.app` / `localhost:3000`) — marketing, auth,
    dashboard, editor, settings.
-2. **Published sites** on any subdomain (`<slug>.websitebuilder.app`) or attached custom domain —
+2. **Published sites** on any subdomain (`<slug>.websiter.app`) or attached custom domain —
    `middleware.ts` looks up the site by host and rewrites to `/site/[siteId]`, which uses a
    service-role Supabase client to read the published site (RLS bypassed for anonymous visitors).
 
@@ -50,7 +50,7 @@ cp .env.example .env.local
 
 - `NEXT_PUBLIC_APP_URL` — your app URL (no trailing slash). Local: `http://localhost:3000`.
 - `NEXT_PUBLIC_ROOT_DOMAIN` — root domain for subdomain rewriting. Local: `localhost:3000`. Prod:
-  e.g. `websitebuilder.app`.
+  e.g. `websiter.app`.
 - `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY`, `SUPABASE_SERVICE_ROLE_KEY` — from
   Supabase.
 - `VERCEL_TOKEN`, `VERCEL_PROJECT_ID`, `VERCEL_TEAM_ID` (optional) — only needed when you start
@@ -78,7 +78,7 @@ Then visit `http://demo.localhost:3000` after publishing a site with the slug `d
 1. Push this repo to GitHub.
 2. Import into Vercel.
 3. Set all env vars from `.env.example` in the Vercel project settings.
-4. Add your apex domain (e.g. `websitebuilder.app`) and a **wildcard** subdomain (`*.websitebuilder.app`)
+4. Add your apex domain (e.g. `websiter.app`) and a **wildcard** subdomain (`*.websiter.app`)
    under **Settings → Domains**.
 5. Update `NEXT_PUBLIC_APP_URL` and `NEXT_PUBLIC_ROOT_DOMAIN` to the production values.
 

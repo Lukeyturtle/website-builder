@@ -13,7 +13,7 @@ export default async function AppLayout({ children }: { children: React.ReactNod
       <header className="border-b border-[var(--color-border)]">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
           <Link href="/dashboard" className="text-base font-semibold tracking-tight">
-            websitebuilder
+            websiter
           </Link>
           <div className="flex items-center gap-3">
             <span className="hidden text-sm text-[var(--color-muted-foreground)] md:inline">
